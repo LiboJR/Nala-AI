@@ -1,27 +1,18 @@
-﻿sounddevice
-google-genai
-google-generativeai
-pillow
-requests
-beautifulsoup4
-duckduckgo-search
-playwright          
-pyautogui
-pyperclip
-pygetwindow       
-opencv-python
-numpy
-webrtcvad-wheels
-mss
-Pillow
-psutil
-comtypes
-pycaw               
-win10toast          
-send2trash
-youtube-transcript-api
-pywinauto
-python-pptx
-pyqt6
-pyinstaller
-customtkinter
+# Core conversational + voice
+google-genai>=0.3.0
+edge-tts>=6.1.0
+sounddevice>=0.4.6
+soundfile>=0.12.1
+numpy>=1.26.0
+
+# File intelligence
+pypdf>=4.0.0
+python-docx>=1.1.0
+openpyxl>=3.1.0
+
+# Vision (optional but enables Modules 3/4)
+opencv-contrib-python>=4.9.0
+pytesseract>=0.3.10
+# ultralytics>=8.2.0   # uncomment for real YOLO object detection
+
+# HUD uses stdlib tkinter — on Linux you may need: sudo apt install python3-tk
